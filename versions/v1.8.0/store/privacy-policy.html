@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Sudoku Notes Assistant</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         max-width: 720px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.65; }
+  h1 { font-size: 26px; border-bottom: 2px solid #2f5aaf; padding-bottom: 8px; }
+  h2 { font-size: 19px; margin-top: 28px; color: #2f5aaf; }
+  code { background: #f2f4f8; padding: 2px 6px; border-radius: 4px; font-size: 14px; }
+  .updated { color: #666; font-size: 14px; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #ddd; color: #666; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="updated">Sudoku Notes Assistant &middot; Last updated: December 8, 2026</p>
+
+<p>This extension helps you solve Sudoku puzzles on sudoku.com by calculating candidate numbers and letting you practice on a blank board. This policy explains what data the extension handles.</p>
+
+<h2>Data collection</h2>
+<p><strong>We do not collect, store, or transmit any personal data.</strong> The extension has no server component, makes no network requests, and sends no analytics. Everything runs locally in your browser.</p>
+
+<h2>Local storage</h2>
+<p>The extension uses the browser's <code>localStorage</code> to remember one thing only: the on-screen position of its helper panel, so it stays where you moved it after a refresh. This data never leaves your device and can be cleared at any time by clearing site data for sudoku.com.</p>
+
+<h2>Clipboard</h2>
+<p>When you click "Copy to clipboard" in the Export Puzzle dialog, the extension writes the puzzle string to your clipboard using the browser clipboard API. This happens only after you click the button; nothing is copied automatically.</p>
+
+<h2>Site access and permissions</h2>
+<p>The extension requests content-script access only to <code>https://sudoku.com/*</code> and <code>https://www.sudoku.com/*</code>. It does not request any host permissions, browsing-history access, or other sensitive permissions. It reads the puzzle from the game's canvas and simulates keyboard input to enter candidates; it does not modify or interfere with the site's own data.</p>
+
+<h2>Third parties</h2>
+<p>No third-party services, SDKs, or advertisers are used. No data is shared with anyone.</p>
+
+<h2>Children</h2>
+<p>The extension is not directed at children under 13 and does not knowingly collect any information from them.</p>
+
+<h2>Contact</h2>
+<p>For questions about this policy, contact the developer through the support link on the Chrome Web Store listing or the project repository at <a href="https://github.com/alphyoung/alphyoung.github.io">github.com/alphyoung/alphyoung.github.io</a>.</p>
+
+<footer>Sudoku Notes Assistant is an independent helper tool and is not affiliated with or endorsed by sudoku.com.</footer>
+</body>
+</html>
